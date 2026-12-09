@@ -40,10 +40,11 @@ Note that Whisper processes audio in [30-second chunks](https://huggingface.co/o
 
 ## Creative Implementation
 
-Now you can use speech in all of your creative sketches. Here are two examples:
+Now you can use speech in all of your creative sketches. Here are three examples:
 
-- **Mad Lib:** users record their responses to build a silly story. [Mad Lib sketch](https://editor.p5js.org/colemanliyah/sketches/0_E5VOu57)
+- **Telephone Game:** players take turns saying a phrase out loud, and each transcription becomes the next player's phrase, see how far the message drifts. [Telephone Game sketch](https://editor.p5js.org/colemanliyah/sketches/mrxGgBCP0)
 - **Note to Self:** an intimate sketch where users speak their thoughts out loud to themselves. [Note to Self sketch](https://editor.p5js.org/colemanliyah/sketches/13vScGYHZ)
+- **Mad Lib:** users record their responses to build a silly story. [Mad Lib sketch](https://editor.p5js.org/colemanliyah/sketches/0_E5VOu57)
 
 ## Under the Hood
 
