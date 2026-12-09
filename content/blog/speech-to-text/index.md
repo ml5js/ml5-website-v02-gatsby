@@ -36,23 +36,6 @@ speechToTextModel = await ml5.speechToText("Whisper", {
 ```
 
 The `language` option tells the model which language it will hear. If you leave it out, it defaults to English.
-
-To record from the microphone, call `transcribeStart()` to begin listening and `transcribeStop()` to stop and get the text back:
-
-```js
-function startListening() {
-  speechToTextModel.transcribeStart();
-}
-
-function stopListening() {
-  speechToTextModel.transcribeStop(gotResults);
-}
-
-function gotResults(results) {
-  console.log(results.text);
-}
-```
-
 Note that Whisper processes audio in [30-second chunks](https://huggingface.co/openai/whisper-base), so longer recordings are handled in segments. 
 
 ## Creative Implementation
