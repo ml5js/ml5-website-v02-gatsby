@@ -18,6 +18,12 @@ We use speech-to-text every day, from dictating a message while texting to voice
 
 To learn more about the model, see the original [Whisper model docs on Hugging Face](https://huggingface.co/openai/whisper-base).
 
+## Demo
+
+<video controls muted width="100%">
+  <source src="./images/sttdemo.mp4" type="video/mp4" />
+</video>
+
 ## Choosing a Model
 
 The `Whisper` models differ in size. From smallest to largest, they are `WhisperTiny`, `WhisperBase` (the default), and `WhisperSmall`. Larger models transcribe more accurately, but they also use more energy. In the spirit of building energy literacy and awareness around AI, we encourage you to start small: try the smallest model first and move up only if it doesn't meet your needs.
@@ -25,7 +31,7 @@ The `Whisper` models differ in size. From smallest to largest, they are `Whisper
 ```js
 //Here when declaring the model is where you can specify which Whisper model to use
 // WhisperBase is the default 
-speechToTextModel = await ml5.speechToText("WhisperSmall"); 
+speechToTextModel = await ml5.speechToText("Whisper"); 
 ```
 
 Each model takes a moment to download the first time you use it in your browser. After that it is cached, so later load times are much faster.
@@ -62,6 +68,9 @@ Performance was the main design challenge. By default the library runs on WebGPU
 
 Speech-to-text adds a new kind of input to ml5.js: your voice. With support for many languages, you can make sketches to share with friends around the world. It also opens up new ways to build accessible work and new ways for participants to interact with your piece.
 
-This project was developed under the mentorship of [Daniel Shiffman](https://github.com/shiffman), with code reviews from [Nasif Rincón](https://github.com/nasif-co), [Bairui Su](https://github.com/pearmini), and [Gottfried Haider](https://github.com/gohai). You can see the full implementation in [PR #321](https://github.com/ml5js/ml5-next-gen/pull/321).
+This project was developed under the mentorship of [Daniel Shiffman](https://github.com/shiffman), with code reviews from [Nasif Rincón](https://github.com/nasif-co), [Bairui Su](https://github.com/pearmini), and [Gottfried Haider](https://github.com/gohai). You can see the full implementation in [PR #321](https://github.com/ml5js/ml5-next-gen/pull/321) and [documentation](https://docs.ml5js.org/#/reference/speech-to-text).
 
 Share your sketches made with this model with us. We'd love to see them!
+
+---
+<span style="color: gray;">[Liyah Coleman](https://www.liyahcoleman.studio/) is a creative technologist avid about open source and system design. She is part of ml5's research team as a graduate student at NYU ITP.</span>
