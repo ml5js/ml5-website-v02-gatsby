@@ -20,7 +20,13 @@ To learn more about the model, see the original [Whisper model docs on Hugging F
 
 ## Choosing a Model
 
-The `whisper` models differ in size. From smallest to largest, they are `whisper-tiny`, `whisper-base` (the default), and `whisper-small`. Larger models transcribe more accurately, but they also use more energy. In the spirit of building energy literacy and awareness around AI, we encourage you to start small: try the smallest model first and move up only if it doesn't meet your needs.
+The `Whisper` models differ in size. From smallest to largest, they are `WhisperTiny`, `WhisperBase` (the default), and `WhisperSmall`. Larger models transcribe more accurately, but they also use more energy. In the spirit of building energy literacy and awareness around AI, we encourage you to start small: try the smallest model first and move up only if it doesn't meet your needs.
+
+```js
+//Here when declaring the model is where you can specify which Whisper model to use
+// WhisperBase is the default 
+speechToTextModel = await ml5.speechToText("WhisperSmall"); 
+```
 
 Each model takes a moment to download the first time you use it in your browser. After that it is cached, so later load times are much faster.
 
