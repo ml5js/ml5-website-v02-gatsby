@@ -121,7 +121,11 @@ const IndexPage = ({ data }) => {
 				<div style={styles.flexContainer}>
 					{projects.map((project) => (
 						<ProjectBox
-							linkURL={project.frontmatter.externalLink}
+							linkURL={
+								project.frontmatter.templateKey === "blog-post"
+									? project.fields.slug
+									: project.frontmatter.externalLink
+							}
 							image={project.frontmatter.image.childImageSharp.gatsbyImageData.images.fallback.src}
 							title={project.frontmatter.title}
 							author={project.frontmatter.author}
@@ -150,6 +154,9 @@ export const query = graphql`
     ) {
       nodes {
         id
+        fields {
+          slug
+        }
         frontmatter {
           templateKey
           title
